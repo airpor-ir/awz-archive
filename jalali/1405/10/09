@@ -443,15 +443,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-30T21:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-30T22:13:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست22:13 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -459,7 +462,44 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T22:13:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:13 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "KRU2634": {
       "flight_number": "KRU2634",
@@ -616,8 +656,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T21:39:23+03:30",
+      "gone_at": "2026-12-30T22:38:42+03:30",
       "history": []
     },
     "NSN4625": {
@@ -649,8 +689,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T21:39:23+03:30",
+      "gone_at": "2026-12-30T22:38:42+03:30",
       "history": []
     },
     "IZG4023": {
@@ -682,8 +722,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T21:39:23+03:30",
+      "gone_at": "2026-12-30T22:38:42+03:30",
       "history": []
     },
     "PYA2375": {
@@ -1000,12 +1040,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "17-18",
@@ -1015,7 +1055,33 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        }
+      ]
     },
     "TBZ5657": {
       "flight_number": "TBZ5657",
@@ -1029,26 +1095,64 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-30T22:30:00",
-      "estimated": "2026-12-30T23:10:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:10"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-30T23:10:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:10"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
+            ]
+          }
+        }
+      ]
     },
     "SHI4339": {
       "flight_number": "SHI4339",
@@ -1064,24 +1168,58 @@
       "scheduled": "2026-12-30T22:55:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "15-16",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "15-16"
+            ]
+          }
+        }
+      ]
     },
     "RAI7561": {
       "flight_number": "RAI7561",
@@ -1097,24 +1235,58 @@
       "scheduled": "2026-12-30T23:20:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "18-19",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "18-19"
+            ]
+          }
+        }
+      ]
     },
     "CPN019": {
       "flight_number": "CPN019",
@@ -1130,24 +1302,58 @@
       "scheduled": "2026-12-30T23:55:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7-8",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7-8"
+            ]
+          }
+        }
+      ]
     },
     "ATS6123": {
       "flight_number": "ATS6123",
@@ -1163,24 +1369,58 @@
       "scheduled": "2026-12-30T23:59:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "1-2",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:38:42+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "1-2"
+            ]
+          }
+        }
+      ]
     }
   }
 }
