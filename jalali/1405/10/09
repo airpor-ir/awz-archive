@@ -61,8 +61,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "PYA2374": {
@@ -92,8 +92,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "KRU2666": {
@@ -126,8 +126,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "QSM1210": {
@@ -160,8 +160,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "KRU2614": {
@@ -194,8 +194,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "IRA954": {
@@ -228,8 +228,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "KRU2646": {
@@ -262,8 +262,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "TBZ5627": {
@@ -296,8 +296,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "SHI4304": {
@@ -330,8 +330,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "RAI7560": {
@@ -364,8 +364,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "NSN4628": {
@@ -395,8 +395,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "TBZ5658": {
@@ -411,16 +411,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-30T21:30:00",
-      "estimated": "2026-12-30T22:10:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-30T22:53:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد22:10"
+        "fa": "نشست22:53"
       },
       "belt": null,
       "board_registration": null,
@@ -428,7 +428,41 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T02:24:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-30T22:10:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-30T22:53:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد22:10"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:53"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4338": {
       "flight_number": "SHI4338",
@@ -460,8 +494,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -528,8 +562,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "RAI7578": {
@@ -559,8 +593,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "ATS6122": {
@@ -577,14 +611,14 @@
       "scheduled": "2026-12-30T23:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -592,7 +626,37 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T02:24:56+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "CPN018": {
       "flight_number": "CPN018",
@@ -621,8 +685,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     }
   },
@@ -755,8 +819,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "QSM1211": {
@@ -788,8 +852,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "KRU2635": {
@@ -821,8 +885,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "TBZ5628": {
@@ -854,8 +918,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "IRB955": {
@@ -887,8 +951,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "SHI4305": {
@@ -920,8 +984,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "RAI7579": {
@@ -953,8 +1017,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": []
     },
     "NSN4629": {
@@ -986,8 +1050,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -1053,8 +1117,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -1112,8 +1176,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -1183,8 +1247,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -1250,8 +1314,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -1317,8 +1381,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -1384,8 +1448,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:24:56+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
