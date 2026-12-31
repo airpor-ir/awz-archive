@@ -555,12 +555,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست18:20 | دریافت بار"
+        "fa": "نشست18:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -604,6 +604,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T19:21:37+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست18:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست18:20 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -620,15 +645,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:10:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست19:10 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -636,7 +664,44 @@
       "first_seen": "2026-12-31T02:24:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T19:21:37+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:10 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "LMB2016": {
       "flight_number": "LMB2016",
@@ -651,15 +716,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T19:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:10:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست19:10 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -667,7 +735,44 @@
       "first_seen": "2026-12-31T02:24:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T19:21:37+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست19:10 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4338": {
       "flight_number": "SHI4338",
