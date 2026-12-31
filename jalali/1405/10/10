@@ -118,15 +118,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T11:41:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست11:41 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -134,7 +137,44 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T11:41:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:41 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4304": {
       "flight_number": "SHI4304",
