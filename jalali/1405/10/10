@@ -406,15 +406,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T22:29:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد | طبق برنامه"
+        "fa": "نشست22:29 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -434,6 +437,42 @@
               {
                 "en": null,
                 "fa": "تاخیردارد | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T22:29:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:29 | دریافت بار"
               }
             ]
           }
@@ -1171,12 +1210,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:53 | دریافت بار"
+        "fa": "نشست21:53 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1217,6 +1256,31 @@
               {
                 "en": null,
                 "fa": "نشست21:53 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:30+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:53 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:53 | پایان دریافت بار"
               }
             ]
           }
