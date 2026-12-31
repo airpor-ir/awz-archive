@@ -1,0 +1,314 @@
+{
+  "arrivals": {
+    "IZG4022": {
+      "flight_number": "IZG4022",
+      "registration": "EP-ZAT",
+      "type": "A320",
+      "icao24": "736834",
+      "tracked_from": "2026-12-30T07:39:23+03:30",
+      "tracked_to": "2026-12-30T07:39:23+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "PYA2374": {
+      "flight_number": "PYA2374",
+      "registration": "EP-PUO",
+      "type": "E145",
+      "icao24": "7342af",
+      "tracked_from": "2026-12-30T11:42:35+03:30",
+      "tracked_to": "2026-12-30T11:42:35+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "QSM1210": {
+      "flight_number": "QSM1210",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2614": {
+      "flight_number": "KRU2614",
+      "registration": "EP-OPI",
+      "type": null,
+      "icao24": "733e09",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2646": {
+      "flight_number": "KRU2646",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2026-12-30T16:05:29+03:30",
+      "tracked_to": "2026-12-30T16:05:29+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5627": {
+      "flight_number": "TBZ5627",
+      "registration": "EP-TAG",
+      "type": null,
+      "icao24": "735027",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4304": {
+      "flight_number": "SHI4304",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7560": {
+      "flight_number": "RAI7560",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4628": {
+      "flight_number": "NSN4628",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5658": {
+      "flight_number": "TBZ5658",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4338": {
+      "flight_number": "SHI4338",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T19:28:57+03:30",
+      "tracked_to": "2026-12-30T22:12:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2634": {
+      "flight_number": "KRU2634",
+      "registration": "EP-MIS",
+      "type": "F100",
+      "icao24": "733533",
+      "tracked_from": "2026-12-30T22:27:34+03:30",
+      "tracked_to": "2026-12-30T23:19:04+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "CPN018": {
+      "flight_number": "CPN018",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "ISP1805": {
+      "flight_number": "ISP1805",
+      "registration": "EP-JIA",
+      "type": null,
+      "icao24": "732921",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4625": {
+      "flight_number": "NSN4625",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IZG4023": {
+      "flight_number": "IZG4023",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2375": {
+      "flight_number": "PYA2375",
+      "registration": "EP-PUO",
+      "type": "E145",
+      "icao24": "7342af",
+      "tracked_from": "2026-12-30T13:25:21+03:30",
+      "tracked_to": "2026-12-30T13:25:21+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "QSM1211": {
+      "flight_number": "QSM1211",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2635": {
+      "flight_number": "KRU2635",
+      "registration": "EP-MIS",
+      "type": "F100",
+      "icao24": "733533",
+      "tracked_from": "2026-12-30T18:29:15+03:30",
+      "tracked_to": "2026-12-30T18:29:15+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5628": {
+      "flight_number": "TBZ5628",
+      "registration": "EP-TAG",
+      "type": null,
+      "icao24": "735027",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB955": {
+      "flight_number": "IRB955",
+      "registration": "EP-MDC",
+      "type": "MD82",
+      "icao24": "733483",
+      "tracked_from": "2026-12-30T18:20:00+03:30",
+      "tracked_to": "2026-12-30T18:20:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4305": {
+      "flight_number": "SHI4305",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4629": {
+      "flight_number": "NSN4629",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2651": {
+      "flight_number": "KRU2651",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2026-12-30T23:04:06+03:30",
+      "tracked_to": "2026-12-30T23:58:47+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5657": {
+      "flight_number": "TBZ5657",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4339": {
+      "flight_number": "SHI4339",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T23:23:18+03:30",
+      "tracked_to": "2026-12-30T23:23:18+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "RAI7561": {
+      "flight_number": "RAI7561",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN019": {
+      "flight_number": "CPN019",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arrivals": {
+    "KRU2682": {
+      "flight_number": "KRU2682",
+      "registration": "EP-NFC",
+      "type": null,
+      "icao24": "7338c3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "KRU2683": {
+      "flight_number": "KRU2683",
+      "registration": "EP-NFC",
+      "type": null,
+      "icao24": "7338c3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4625": {
+      "flight_number": "NSN4625",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
