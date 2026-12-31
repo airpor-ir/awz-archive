@@ -1069,15 +1069,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T21:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T20:59:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست20:59 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1085,7 +1088,44 @@
       "first_seen": "2026-12-31T03:03:12+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T21:01:32+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست20:59 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "ISP1826": {
       "flight_number": "ISP1826",
@@ -2643,12 +2683,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -2810,6 +2850,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T21:01:32+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2827,17 +2892,14 @@
       "scheduled": "2026-12-31T22:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
+      "dispatch_status": null,
       "remark": {
-        "en": "Security Check",
-        "fa": "ورود به سالن بازرسی"
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "15-16",
@@ -2871,6 +2933,38 @@
             "check_in_text": [
               null,
               "15-16"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T21:01:32+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              {
+                "en": "Security Check",
+                "fa": "ورود به سالن بازرسی"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
             ]
           }
         }
