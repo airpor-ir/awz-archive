@@ -414,7 +414,7 @@
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد | طبق برنامه"
       },
       "belt": null,
       "board_registration": null,
@@ -422,7 +422,23 @@
       "first_seen": "2026-12-30T22:38:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T17:11:36+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد | طبق برنامه"
+              }
+            ]
+          }
+        }
+      ]
     },
     "KRU2656": {
       "flight_number": "KRU2656",
