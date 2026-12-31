@@ -1,0 +1,38 @@
+{
+  "arrivals": {},
+  "departures": {
+    "KRU2637": {
+      "flight_number": "KRU2637",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Bandar Abbas",
+        "fa": "بندرعباس"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T06:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T12:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
