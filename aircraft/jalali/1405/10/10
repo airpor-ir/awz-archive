@@ -10,6 +10,17 @@
       "sources": [
         "board THR"
       ]
+    },
+    "SHI4304": {
+      "flight_number": "SHI4304",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -18,6 +29,17 @@
       "registration": "EP-NFC",
       "type": null,
       "icao24": "7338c3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4305": {
+      "flight_number": "SHI4305",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
