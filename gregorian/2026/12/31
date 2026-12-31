@@ -437,15 +437,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T16:30:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست16:30 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -453,7 +456,44 @@
       "first_seen": "2026-12-30T22:38:42+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:41:38+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T16:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست16:30 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "NSN4624": {
       "flight_number": "NSN4624",
