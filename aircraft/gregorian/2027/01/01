@@ -1,0 +1,72 @@
+{
+  "arrivals": {
+    "RAI7560": {
+      "flight_number": "RAI7560",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2682": {
+      "flight_number": "KRU2682",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN018": {
+      "flight_number": "CPN018",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "RAI7561": {
+      "flight_number": "RAI7561",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2683": {
+      "flight_number": "KRU2683",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN019": {
+      "flight_number": "CPN019",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
