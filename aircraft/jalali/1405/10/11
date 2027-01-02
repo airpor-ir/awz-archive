@@ -32,9 +32,97 @@
       "sources": [
         "board THR"
       ]
+    },
+    "SHI5567": {
+      "flight_number": "SHI5567",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2027-01-01T12:08:56+03:30",
+      "tracked_to": "2027-01-01T13:29:34+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2636": {
+      "flight_number": "KRU2636",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T13:38:39+03:30",
+      "tracked_to": "2027-01-01T15:05:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2666": {
+      "flight_number": "KRU2666",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T19:01:38+03:30",
+      "tracked_to": "2027-01-01T19:26:28+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IZG4020": {
+      "flight_number": "IZG4020",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4304": {
+      "flight_number": "SHI4304",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1804": {
+      "flight_number": "ISP1804",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
+    "KRU2637": {
+      "flight_number": "KRU2637",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T06:02:10+03:30",
+      "tracked_to": "2027-01-01T07:17:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2667": {
+      "flight_number": "KRU2667",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T08:05:51+03:30",
+      "tracked_to": "2027-01-01T08:05:51+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "RAI7561": {
       "flight_number": "RAI7561",
       "registration": "EP-NEB",
@@ -57,11 +145,88 @@
         "board THR"
       ]
     },
+    "SHI5566": {
+      "flight_number": "SHI5566",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2027-01-01T14:34:49+03:30",
+      "tracked_to": "2027-01-01T14:34:49+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "CPN019": {
       "flight_number": "CPN019",
       "registration": "EP-CPD",
       "type": null,
       "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2633": {
+      "flight_number": "KRU2633",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T16:12:44+03:30",
+      "tracked_to": "2027-01-01T19:14:50+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2635": {
+      "flight_number": "KRU2635",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T20:02:51+03:30",
+      "tracked_to": "2027-01-01T20:02:51+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IZG4021": {
+      "flight_number": "IZG4021",
+      "registration": "EP-ZAT",
+      "type": null,
+      "icao24": "736834",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4305": {
+      "flight_number": "SHI4305",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "ISP1805": {
+      "flight_number": "ISP1805",
+      "registration": "EP-JIB",
+      "type": "B733",
+      "icao24": "732922",
+      "tracked_from": "2027-01-01T23:27:06+03:30",
+      "tracked_to": "2027-01-01T23:27:06+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "FPI7427": {
+      "flight_number": "FPI7427",
+      "registration": "EP-FPA",
+      "type": null,
+      "icao24": "731a01",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
